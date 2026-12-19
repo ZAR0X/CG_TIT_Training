@@ -7,6 +7,7 @@ public class WareHouse {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter zone coordinates:");
         // Example input: Zone 1: (2,3) to (5,2) | Zone 2: (-5,2) to (-2,3)
+        // Example input: Zone 1: (-5,-5) to (0,0) | Zone 2: (-8,-8) to (-3,-3)
         String input = sc.nextLine();
 
         Pattern pattern = Pattern.compile("\\((-?\\d+)\\s*,\\s*(-?\\d+)\\)");
@@ -39,7 +40,6 @@ public class WareHouse {
     }
 
     System.out.println("Zones Overlap: Yes | Overlap Area: " + area + "sq.m");
-
     }
 
 }
