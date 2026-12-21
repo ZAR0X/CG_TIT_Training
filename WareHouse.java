@@ -40,6 +40,7 @@ public class WareHouse {
         return;
     }
     System.out.println("Zones Overlap: Yes | Overlap Area: " + area + "sq.m");
+    sc.close();
     }
  
 }

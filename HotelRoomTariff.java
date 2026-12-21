@@ -8,6 +8,7 @@ public class HotelRoomTariff {
 
         if (roomType != 'S' && roomType != 'D' && roomType != 'U') {
             System.out.println("Invalid room type.");
+            sc.close();
             return;
         }
 
@@ -19,6 +20,7 @@ public class HotelRoomTariff {
 
         if (peakSeason != 'Y' && peakSeason != 'N') {
             System.out.println("Invalid input for peak season.");
+            sc.close();
             return;
         }
 
@@ -27,6 +29,7 @@ public class HotelRoomTariff {
 
         if (weekend != 'Y' && weekend != 'N') {
             System.out.println("Invalid input for weekend.");
+            sc.close();
             return;
         }
 
@@ -35,6 +38,7 @@ public class HotelRoomTariff {
 
         if (breakfast != 'Y' && breakfast != 'N') {
             System.out.println("Invalid input for breakfast.");
+            sc.close();
             return;
         }
 
@@ -65,5 +69,6 @@ public class HotelRoomTariff {
         }
         System.out.println("Nightly Rate: " + tariff);
         System.out.println(night + "-Night Total: " + tariff * night);
+        sc.close();
     }
 }
