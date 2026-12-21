@@ -32,14 +32,14 @@ public class WareHouse {
     int width = Math.min(z1x2, z2x2) - Math.max(z1x1, z2x1);
     int height = Math.min(z1y2, z2y2) - Math.max(z1y1, z2y1);
 
-    int area = 0;
-    if (width<=0 && height<=0) {
+    int area = Math.abs(width*height);
+
+    if (width<=0 || height<=0) {
         System.out.println("Zones Overlap: No");
         sc.close();
         return;
     }
-
     System.out.println("Zones Overlap: Yes | Overlap Area: " + area + "sq.m");
     }
-
+ 
 }
