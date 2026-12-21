@@ -11,15 +11,16 @@ public class WaterSupplyMeter {
                 bill -= 100;
             }
         } else if (usage <= 50) {
-            bill = (20*15) + (usage-20)*30;
+            bill = (20*15) + (usage-20)*28;
         } else {
-            bill = (20*15) + (30*30) + (usage-50)*42;
+            bill = (20*15) + (30*28) + (usage-50)*42;
         }
         
         return bill;
     }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the water usage: ");
         int usage = sc.nextInt();
         double bill = calculateWaterBill(usage);
         double levy = 0;
