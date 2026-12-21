@@ -26,5 +26,6 @@ public class IncomeTax {
         System.out.println("Cess: Rs " + cess);
         System.out.println("Total Tax: Rs " + totalTax);
         System.out.println("Net Take-Home  : Rs " + takeHome);
+        sc.close();
     }
 }
